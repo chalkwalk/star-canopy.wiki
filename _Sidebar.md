@@ -8,6 +8,7 @@
 * [Outputs](outputs)
 * [Gallery](gallery)
 * [Developers](developers)
+* [Command reference](man)
 
 ---
 
